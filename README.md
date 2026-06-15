@@ -71,6 +71,13 @@ numbers, objects, strings, etc. Lodash’s modular methods are great for:
  * Manipulating & testing values
  * Creating composite functions
 
+## Optimizing Bundle Size
+
+If you're using Lodash in a bundled application, importing the full build adds ~96 kB (gzipped)
+to your output. See the
+[Tree Shaking & On-Demand Loading Guide](https://github.com/lodash/lodash/blob/HEAD/doc/tree-shaking-guide.md)
+for per-method imports, build tool configuration, and size comparison data.
+
 ## Module Formats
 
 Lodash is available in a [variety of builds](https://lodash.com/custom-builds) & module formats.
